@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82022002-ED0E-4630-9044-6A297D5BA6C7}|StudentAPI\\StudentAPI.csproj|c:\\users\\admin\\source\\repos\\studentapi\\studentapi\\services\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82022002-ED0E-4630-9044-6A297D5BA6C7}|StudentAPI\\StudentAPI.csproj|solutionrelative:studentapi\\services\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82022002-ED0E-4630-9044-6A297D5BA6C7}|StudentAPI\\StudentAPI.csproj|c:\\users\\admin\\source\\repos\\studentapi\\studentapi\\models\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82022002-ED0E-4630-9044-6A297D5BA6C7}|StudentAPI\\StudentAPI.csproj|solutionrelative:studentapi\\models\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82022002-ED0E-4630-9044-6A297D5BA6C7}|StudentAPI\\StudentAPI.csproj|c:\\users\\admin\\source\\repos\\studentapi\\studentapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82022002-ED0E-4630-9044-6A297D5BA6C7}|StudentAPI\\StudentAPI.csproj|solutionrelative:studentapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82022002-ED0E-4630-9044-6A297D5BA6C7}|StudentAPI\\StudentAPI.csproj|c:\\users\\admin\\source\\repos\\studentapi\\studentapi\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82022002-ED0E-4630-9044-6A297D5BA6C7}|StudentAPI\\StudentAPI.csproj|solutionrelative:studentapi\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82022002-ED0E-4630-9044-6A297D5BA6C7}|StudentAPI\\StudentAPI.csproj|c:\\users\\admin\\source\\repos\\studentapi\\studentapi\\studentapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{82022002-ED0E-4630-9044-6A297D5BA6C7}|StudentAPI\\StudentAPI.csproj|solutionrelative:studentapi\\studentapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82022002-ED0E-4630-9044-6A297D5BA6C7}|StudentAPI\\StudentAPI.csproj|c:\\users\\admin\\source\\repos\\studentapi\\studentapi\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82022002-ED0E-4630-9044-6A297D5BA6C7}|StudentAPI\\StudentAPI.csproj|solutionrelative:studentapi\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82022002-ED0E-4630-9044-6A297D5BA6C7}|StudentAPI\\StudentAPI.csproj|c:\\users\\admin\\source\\repos\\studentapi\\studentapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{82022002-ED0E-4630-9044-6A297D5BA6C7}|StudentAPI\\StudentAPI.csproj|solutionrelative:studentapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\StudentAPI\\StudentAPI.csproj",
+              "RelativeDocumentMoniker": "StudentAPI\\StudentAPI.csproj",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\StudentAPI\\StudentAPI.csproj",
+              "RelativeToolTip": "StudentAPI\\StudentAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-30T08:52:57.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\StudentAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\StudentAPI\\appsettings.json",
+              "RelativeToolTip": "StudentAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-30T04:31:35.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\StudentAPI\\Program.cs",
+              "RelativeDocumentMoniker": "StudentAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\StudentAPI\\Program.cs",
+              "RelativeToolTip": "StudentAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T04:31:14.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\StudentAPI\\Services\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "StudentAPI\\Services\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\StudentAPI\\Services\\StudentRepository.cs",
+              "RelativeToolTip": "StudentAPI\\Services\\StudentRepository.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAwEUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T04:08:06.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\StudentAPI\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "StudentAPI\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\StudentAPI\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "StudentAPI\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAUwG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T04:32:44.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\StudentAPI\\Interfaces\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "StudentAPI\\Interfaces\\IStudentRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\StudentAPI\\Interfaces\\IStudentRepository.cs",
+              "RelativeToolTip": "StudentAPI\\Interfaces\\IStudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T04:02:51.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Students.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\StudentAPI\\Models\\Students.cs",
+              "RelativeDocumentMoniker": "StudentAPI\\Models\\Students.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentAPI\\StudentAPI\\Models\\Students.cs",
+              "RelativeToolTip": "StudentAPI\\Models\\Students.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T03:59:32.747Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
