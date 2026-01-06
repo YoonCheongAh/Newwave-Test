@@ -14,7 +14,7 @@ namespace StudentAPI.Models
         public int Age {  get; set; }
 
         [Required]
-        public string className {  get; set; }
+        public string ClassName {  get; set; }
         public bool Graduate { get; set; }
     }
 }

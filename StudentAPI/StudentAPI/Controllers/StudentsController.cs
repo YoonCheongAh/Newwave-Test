@@ -12,7 +12,7 @@ namespace StudentAPI.Controllers
         RecordNotFound,
         CouldNotCreateStudent,
         CouldNotUpdateStudent,
-        CouldNotDeleteStundent
+        CouldNotDeleteStudent
     }
     #endregion
 
@@ -25,6 +25,8 @@ namespace StudentAPI.Controllers
         public StudentsController(IStudentRepository studentRepository)
         {
             _studentRepository = studentRepository;
+
+
         }
         #endregion
 
@@ -100,7 +102,7 @@ namespace StudentAPI.Controllers
             }
             catch(Exception)
             {
-                return BadRequest(ErrorCode.CouldNotDeleteStundent.ToString());
+                return BadRequest(ErrorCode.CouldNotDeleteStudent.ToString());
             }
             return NoContent();
         }

@@ -52,7 +52,7 @@ namespace StudentAPI.Services
                 ID = "2022601689",
                 Name = "Nguyen Duc Duong",
                 Age = 22,
-                className = "KTPM",
+                ClassName = "KTPM",
                 Graduate = true
             };
 
@@ -61,7 +61,7 @@ namespace StudentAPI.Services
                 ID = "202202586",
                 Name = "Le Thai Son",
                 Age = 22,
-                className = "CNTT",
+                ClassName = "CNTT",
                 Graduate = false
             };
 
@@ -70,7 +70,7 @@ namespace StudentAPI.Services
                 ID = "2023091999",
                 Name = "Vu Duc Dung",
                 Age = 22,
-                className = "KHMT",
+                ClassName = "KHMT",
                 Graduate = false
             };
 

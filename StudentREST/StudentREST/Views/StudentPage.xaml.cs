@@ -1,5 +1,6 @@
-using StudentREST.Models;
+﻿using StudentREST.Models;
 using StudentREST.Services;
+using System.Diagnostics;
 namespace StudentREST.Views
 {
     [QueryProperty(nameof(Student), "Students")]
@@ -17,6 +18,13 @@ namespace StudentREST.Views
                 _isNewStudent = isNewStudent(value);
                 _student = value;
                 OnPropertyChanged();
+
+                Debug.WriteLine($"=== Student Set ===");
+                Debug.WriteLine($"ID: {_student?.ID}");
+                Debug.WriteLine($"Name: {_student?.Name}");
+                Debug.WriteLine($"Age: {_student?.Age}");
+                Debug.WriteLine($"ClassName: {_student?.ClassName}");
+                Debug.WriteLine($"IsNew: {_isNewStudent}");
             }
         }
 
@@ -29,11 +37,7 @@ namespace StudentREST.Views
 
         bool isNewStudent(Students student)
         {
-            if (student == null)
-            {
-                return true;
-            }
-            if (string.IsNullOrWhiteSpace(student.Name) && string.IsNullOrWhiteSpace(student.className))
+            if (string.IsNullOrWhiteSpace(student.Name) && string.IsNullOrWhiteSpace(student.ClassName))
                 return true;
             return false;
         }

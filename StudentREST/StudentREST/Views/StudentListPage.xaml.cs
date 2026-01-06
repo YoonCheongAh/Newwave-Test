@@ -19,9 +19,9 @@ namespace StudentREST.Views
 
         async void OnAddStudentClicked(object sender, EventArgs e)
         {
-            var navigationParameter = new Dictionary<string, object>()
+            var navigationParameter = new Dictionary<string, object>
             {
-                {"Students", new Students{ID = Guid.NewGuid().ToString()} }
+                { nameof(Students), new Students { ID = Guid.NewGuid().ToString() } }
             };
             await Shell.Current.GoToAsync(nameof(StudentPage), navigationParameter);
         }
@@ -33,7 +33,6 @@ namespace StudentREST.Views
                 {nameof(Students), e.CurrentSelection.FirstOrDefault() as Students }
             };
             await Shell.Current.GoToAsync(nameof(StudentPage), navigationParameter);
-            collectionView.SelectedItem = null;
         }
     }
 }

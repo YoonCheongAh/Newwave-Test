@@ -20,6 +20,17 @@
         </Style>
     </ContentPage.Resources>
     <VerticalStackLayout Margin="20">
+
+        <Label Text="Mã sinh viên" />
+        <Label Text="{Binding Student.ID}" 
+                   FontAttributes="None"
+                   FontSize="16"
+                   TextColor="Gray"
+                   Margin="0,0,0,10"/>
+
+        <Label Text="Nhập mã sinh viên" />
+        <Entry Text="{Binding Student.ID}" 
+               Placeholder="Nhập mã sinh viên" />
         
         <Label Text="Tên sinh viên" />
         <Entry Text="{Binding Student.Name}" 
@@ -31,7 +42,7 @@
                Placeholder="Nhập tuổi" />
 
         <Label Text="Lớp" />
-        <Entry Text="{Binding Student.className}"
+        <Entry Text="{Binding Student.ClassName}"
                Placeholder="Nhập tên lớp học" />
         <Label Text="Đã tốt nghiệp" />
         <Switch IsToggled="{Binding Student.Graduate}" />

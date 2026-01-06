@@ -12,7 +12,7 @@ namespace StudentREST.Models
 
         public string Name { get; set; }
         public int? Age { get; set; }
-        public string className{ get; set; } 
+        public string ClassName{ get; set; } 
 
         public bool Graduate { get; set; }
     }

@@ -11,36 +11,24 @@
       "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\views\\studentlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\services\\restservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\services\\restservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\services\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\services\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\services\\irestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\services\\irestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\models\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\models\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\views\\studentpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\views\\studentpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\views\\studentpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\views\\studentpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\views\\studentpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\views\\studentpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentREST\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\services\\restservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\services\\restservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -55,12 +43,36 @@
       "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\services\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\services\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\models\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\models\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\services\\irestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\services\\irestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|solutionrelative:studentrest\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F9399D9F-07BD-4F25-B5D8-F4C8B106F1B2}|StudentREST\\StudentREST.csproj|c:\\users\\admin\\source\\repos\\studentrest\\studentrest\\resources\\images\\plus.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
@@ -82,20 +94,99 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 9,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "StudentREST\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "StudentREST\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAtwEQAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:34:47.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Services\\IStudentService.cs",
+              "RelativeDocumentMoniker": "StudentREST\\Services\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Services\\IStudentService.cs",
+              "RelativeToolTip": "StudentREST\\Services\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T06:47:03.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "RestService.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Services\\RestService.cs",
               "RelativeDocumentMoniker": "StudentREST\\Services\\RestService.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Services\\RestService.cs",
               "RelativeToolTip": "StudentREST\\Services\\RestService.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAAwGoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADAAAAAAAAAAAAAnwEAAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T06:47:12.978Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-30T06:47:12.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Students.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Models\\Students.cs",
+              "RelativeDocumentMoniker": "StudentREST\\Models\\Students.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Models\\Students.cs",
+              "RelativeToolTip": "StudentREST\\Models\\Students.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T06:42:32.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "StudentREST\\Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Services\\StudentService.cs",
+              "RelativeToolTip": "StudentREST\\Services\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T06:47:23.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Views\\StudentPage.xaml",
+              "RelativeDocumentMoniker": "StudentREST\\Views\\StudentPage.xaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Views\\StudentPage.xaml",
+              "RelativeToolTip": "StudentREST\\Views\\StudentPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-31T02:30:12.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Views\\StudentPage.xaml.cs",
+              "RelativeDocumentMoniker": "StudentREST\\Views\\StudentPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Views\\StudentPage.xaml.cs",
+              "RelativeToolTip": "StudentREST\\Views\\StudentPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T02:33:25.325Z"
             },
             {
               "$type": "Document",
@@ -105,61 +196,9 @@
               "RelativeDocumentMoniker": "StudentREST\\Views\\StudentListPage.xaml.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Views\\StudentListPage.xaml.cs",
               "RelativeToolTip": "StudentREST\\Views\\StudentListPage.xaml.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAowBkAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwB8AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-31T02:33:22.548Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Students.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Models\\Students.cs",
-              "RelativeDocumentMoniker": "StudentREST\\Models\\Students.cs",
-              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Models\\Students.cs",
-              "RelativeToolTip": "StudentREST\\Models\\Students.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T06:42:32.09Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "StudentPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Views\\StudentPage.xaml.cs",
-              "RelativeDocumentMoniker": "StudentREST\\Views\\StudentPage.xaml.cs",
-              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Views\\StudentPage.xaml.cs",
-              "RelativeToolTip": "StudentREST\\Views\\StudentPage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T02:33:25.325Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IStudentService.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Services\\IStudentService.cs",
-              "RelativeDocumentMoniker": "StudentREST\\Services\\IStudentService.cs",
-              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Services\\IStudentService.cs",
-              "RelativeToolTip": "StudentREST\\Services\\IStudentService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T06:47:03.29Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IRestService.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Services\\IRestService.cs",
-              "RelativeDocumentMoniker": "StudentREST\\Services\\IRestService.cs",
-              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Services\\IRestService.cs",
-              "RelativeToolTip": "StudentREST\\Services\\IRestService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T06:46:43.087Z",
               "EditorCaption": ""
             },
             {
@@ -172,64 +211,23 @@
               "RelativeToolTip": "StudentREST\\Views\\StudentListPage.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-31T02:32:30.412Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-31T02:32:30.412Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "StudentPage.xaml",
-              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Views\\StudentPage.xaml",
-              "RelativeDocumentMoniker": "StudentREST\\Views\\StudentPage.xaml",
-              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Views\\StudentPage.xaml",
-              "RelativeToolTip": "StudentREST\\Views\\StudentPage.xaml",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCwAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-31T02:30:12.88Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "StudentService.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Services\\StudentService.cs",
-              "RelativeDocumentMoniker": "StudentREST\\Services\\StudentService.cs",
-              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Services\\StudentService.cs",
-              "RelativeToolTip": "StudentREST\\Services\\StudentService.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAIwCIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T06:47:23.54Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "AppShell.xaml",
-              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\AppShell.xaml",
-              "RelativeDocumentMoniker": "StudentREST\\AppShell.xaml",
-              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\AppShell.xaml",
-              "RelativeToolTip": "StudentREST\\AppShell.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-30T06:44:15.581Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
               "Title": "MauiProgram.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\MauiProgram.cs",
               "RelativeDocumentMoniker": "StudentREST\\MauiProgram.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\MauiProgram.cs",
               "RelativeToolTip": "StudentREST\\MauiProgram.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA9AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T03:25:25.207Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-31T03:25:25.207Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 8,
               "Title": "Constants.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Constants.cs",
               "RelativeDocumentMoniker": "StudentREST\\Constants.cs",
@@ -237,12 +235,11 @@
               "RelativeToolTip": "StudentREST\\Constants.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T02:13:54.41Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-31T02:13:54.41Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 9,
               "Title": "AppShell.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\AppShell.xaml.cs",
               "RelativeDocumentMoniker": "StudentREST\\AppShell.xaml.cs",
@@ -250,25 +247,23 @@
               "RelativeToolTip": "StudentREST\\AppShell.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T03:25:07.039Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-31T03:25:07.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\AppShell.xaml",
+              "RelativeDocumentMoniker": "StudentREST\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\AppShell.xaml",
+              "RelativeToolTip": "StudentREST\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-30T06:44:15.581Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\App.xaml",
-              "RelativeDocumentMoniker": "StudentREST\\App.xaml",
-              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\App.xaml",
-              "RelativeToolTip": "StudentREST\\App.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-31T03:24:26.361Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\App.xaml.cs",
               "RelativeDocumentMoniker": "StudentREST\\App.xaml.cs",
@@ -276,12 +271,59 @@
               "RelativeToolTip": "StudentREST\\App.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T03:24:11.451Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-31T03:24:11.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\App.xaml",
+              "RelativeDocumentMoniker": "StudentREST\\App.xaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\App.xaml",
+              "RelativeToolTip": "StudentREST\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-31T03:24:26.361Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
+              "Title": "IRestService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Services\\IRestService.cs",
+              "RelativeDocumentMoniker": "StudentREST\\Services\\IRestService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Services\\IRestService.cs",
+              "RelativeToolTip": "StudentREST\\Services\\IRestService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T06:46:43.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainApplication.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Platforms\\Android\\MainApplication.cs",
+              "RelativeDocumentMoniker": "StudentREST\\Platforms\\Android\\MainApplication.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Platforms\\Android\\MainApplication.cs",
+              "RelativeToolTip": "StudentREST\\Platforms\\Android\\MainApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:15:56.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainActivity.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Platforms\\Android\\MainActivity.cs",
+              "RelativeDocumentMoniker": "StudentREST\\Platforms\\Android\\MainActivity.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Platforms\\Android\\MainActivity.cs",
+              "RelativeToolTip": "StudentREST\\Platforms\\Android\\MainActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:15:53.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "plus.png - PNG [28x28, 32 bit, PNG]",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Resources\\Images\\plus.png",
               "RelativeDocumentMoniker": "StudentREST\\Resources\\Images\\plus.png",
@@ -293,7 +335,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 19,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "StudentREST\\Properties\\launchSettings.json",
@@ -305,7 +347,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 20,
               "Title": "StudentREST.csproj",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentREST\\StudentREST\\StudentREST.csproj",
               "RelativeDocumentMoniker": "StudentREST\\StudentREST.csproj",
